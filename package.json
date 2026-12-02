@@ -1,0 +1,56 @@
+{
+  "name": "@islx/crux",
+  "version": "1.0.0",
+  "description": "Standalone Silent-Decision X-Ray, 0-Git-Conflict Semantic Merge Guard, and Post-Diff Behavioral PR Receipts for TypeScript, JavaScript, Python, and Rust.",
+  "license": "(Apache-2.0 AND Elastic-2.0)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "crux": "./bin/islx-crux.mjs",
+    "islx-crux": "./bin/islx-crux.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./mcp": "./mcp/server.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "mcp/",
+    "docs/",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE",
+    "LICENSE-APACHE-2.0.txt",
+    "LICENSE-ELASTIC-2.0.txt"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "keywords": [
+    "islx",
+    "crux",
+    "code-review",
+    "semantic-merge",
+    "smt",
+    "z3",
+    "cvc5",
+    "ai-agents",
+    "mcp",
+    "static-analysis"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ship-gate/crux.git"
+  },
+  "homepage": "https://github.com/Ship-gate/crux#readme",
+  "bugs": {
+    "url": "https://github.com/Ship-gate/crux/issues"
+  }
+}
